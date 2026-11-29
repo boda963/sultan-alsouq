@@ -515,3 +515,6 @@ body.boosted .boost-badge{display:flex}
 .buy-btn:disabled{opacity:.45;filter:saturate(.6)}
 .item[data-act]:active{transform:scale(.995);background:rgba(255,255,255,.075)}
 .item{transition:background .15s ease, transform .12s ease}
+
+.ratio{unicode-bidi:isolate}
+.stage-count{direction:ltr}

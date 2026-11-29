@@ -29,6 +29,10 @@
       if (n < 100) return n.toFixed(2);
       return Math.round(n).toLocaleString('en-US');
     },
+    mins(sec) {
+      const m = Math.round(sec / 60);
+      return m === 1 ? 'دقيقة' : m === 2 ? 'دقيقتين' : m + ' دقائق';
+    },
     time(sec) {
       sec = Math.max(0, Math.floor(sec));
       const m = Math.floor(sec / 60), s = sec % 60;

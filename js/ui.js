@@ -209,7 +209,7 @@
           <div class="item-sub tiny" data-bind="proj:${p.id}:lock"></div>
         </div>
         <button class="buy-btn" data-act="buyProj" data-id="${p.id}" data-afford="proj:${p.id}">
-          <span data-bind="proj:${p.id}:cost">0</span><small>دينار</small>
+          <span data-bind="proj:${p.id}:cost">0</span><small>${locked ? 'مقفول' : 'دينار'}</small>
         </button>
       </div>`;
     }).join('');
@@ -223,7 +223,7 @@
       return `<div class="item">
         <div class="item-icon">${sk.emoji}</div>
         <div class="item-main">
-          <div class="item-title">${sk.name} <span class="lvl-badge">${lvl}/3</span></div>
+          <div class="item-title">${sk.name} <span class="lvl-badge" dir="ltr">${lvl}/3</span></div>
           <div class="item-sub" data-bind="skill:${sk.id}:value">${sk.desc}</div>
           <div class="dots">${dots}</div>
         </div>
@@ -242,7 +242,7 @@
         <div class="item-icon">${a.emoji}</div>
         <div class="item-main">
           <div class="item-title">${a.name} <span class="code-tag">${a.code}</span></div>
-          <div class="item-sub">السعر: <b data-bind="asset:${a.id}:price">${F.price(S.prices[a.id])}</b> دينار · <span data-bind="asset:${a.id}:hold">0</span></div>
+          <div class="item-sub">السعر: <b data-bind="asset:${a.id}:price">${F.price(S.prices[a.id])}</b> دينار <span class="chg" data-chg="${a.id}">—</span> · <span data-bind="asset:${a.id}:hold">0</span></div>
           <div class="item-sub tiny">قيمتهم: <span data-bind="asset:${a.id}:value">—</span></div>
         </div>
         <div class="btn-row">
@@ -282,7 +282,7 @@
         <div class="item-icon">${o.emoji}</div>
         <div class="item-main">
           <div class="item-title">${o.name}</div>
-          <div class="item-sub">تاخد <b>${F.num(o.amount)}</b> · ترجّع <b>${F.num(o.amount * (1 + o.rate))}</b> بعد ${F.clock(o.term)}</div>
+          <div class="item-sub">تاخد <b>${F.num(o.amount)}</b> · ترجّع <b>${F.num(o.amount * (1 + o.rate))}</b> بعد ${F.mins(o.term)}</div>
           <div class="item-sub tiny">فايدة ${(o.rate * 100).toFixed(0)}% · لو اتأخرت: حجز ٢٠٪ من الكاش وتقييم أقل</div>
         </div>
         <button class="buy-btn" data-act="takeLoan" data-id="${o.key}" ${locked ? 'disabled' : ''}>
@@ -336,7 +336,7 @@
         <div class="item-icon">${q.emoji}</div>
         <div class="item-main">
           <div class="item-title">${q.name}</div>
-          <div class="item-sub"><b>${prog}</b> / ${q.goal}</div>
+          <div class="item-sub"><span dir="ltr" class="ratio"><b>${prog}</b> / ${q.goal}</span></div>
           <div class="q-bar"><i style="width:${(prog / q.goal) * 100}%"></i></div>
         </div>
         <button class="buy-btn${done && !claimed ? ' ok' : ''}" data-act="claim" data-id="${q.id}" ${done && !claimed ? '' : 'disabled'}>
