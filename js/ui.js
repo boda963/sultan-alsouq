@@ -336,7 +336,7 @@
         <div class="item-icon">${q.emoji}</div>
         <div class="item-main">
           <div class="item-title">${q.name}</div>
-          <div class="item-sub"><span dir="ltr" class="ratio"><b>${prog}</b> / ${q.goal}</span></div>
+          <div class="item-sub"><b>${prog}</b> من ${q.goal}</div>
           <div class="q-bar"><i style="width:${(prog / q.goal) * 100}%"></i></div>
         </div>
         <button class="buy-btn${done && !claimed ? ' ok' : ''}" data-act="claim" data-id="${q.id}" ${done && !claimed ? '' : 'disabled'}>
