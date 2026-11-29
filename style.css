@@ -518,3 +518,6 @@ body.boosted .boost-badge{display:flex}
 
 .ratio{unicode-bidi:isolate}
 .stage-count{direction:ltr}
+
+.chg{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.price-line{direction:ltr;unicode-bidi:isolate}

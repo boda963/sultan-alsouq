@@ -50,29 +50,29 @@ window.GD = {
 
   /* ===== الصرافة ===== */
   assets: [
-    { id: 'gold', code: 'XAU', name: 'ذهب',   unit: 'جرام', emoji: '🪙', price: 4800, vol: 0.0045, drift: 0.000045, exempt: true },
-    { id: 'usd',  code: 'USD', name: 'دولار', unit: 'دولار', emoji: '💵', price: 48.4, vol: 0.0016, drift: 0.000008, exempt: false },
-    { id: 'eur',  code: 'EUR', name: 'يورو',  unit: 'يورو',  emoji: '💶', price: 52.6, vol: 0.0019, drift: 0.000006, exempt: false },
-    { id: 'sar',  code: 'SAR', name: 'ريال',  unit: 'ريال',  emoji: '🇸🇦', price: 12.9, vol: 0.0011, drift: 0.000004, exempt: false }
+    { id: 'gold', code: 'XAU', name: 'ذهب',   unit: 'جرام', emoji: '🪙', price: 4800, vol: 0.0022, drift: 0.000045, exempt: true },
+    { id: 'usd',  code: 'USD', name: 'دولار', unit: 'دولار', emoji: '💵', price: 48.4, vol: 0.0008, drift: 0.000008, exempt: false },
+    { id: 'eur',  code: 'EUR', name: 'يورو',  unit: 'يورو',  emoji: '💶', price: 52.6, vol: 0.0009, drift: 0.000006, exempt: false },
+    { id: 'sar',  code: 'SAR', name: 'ريال',  unit: 'ريال',  emoji: '🇸🇦', price: 12.9, vol: 0.0006, drift: 0.000004, exempt: false }
   ],
 
   /* ===== البورصة (15 شركة خيالية) ===== */
   stocks: [
-    { code: 'NILC', name: 'النيل للأسمنت',   sector: 'صناعة',  price: 142, vol: 0.0115, div: 0.000032, drift: 0.000012 },
-    { code: 'SAFA', name: 'صفا للأغذية',     sector: 'تجزئة',  price: 86,  vol: 0.0085, div: 0.00005,  drift: 0.00001 },
-    { code: 'ORXT', name: 'أوريكس للتقنية',  sector: 'تقنية',  price: 310, vol: 0.019,  div: 0.000018, drift: 0.00002 },
-    { code: 'BAHR', name: 'بحر للشحن',       sector: 'نقل',    price: 64,  vol: 0.011,  div: 0.000042, drift: 0.000008 },
-    { code: 'SHMS', name: 'شمس للطاقة',      sector: 'طاقة',   price: 205, vol: 0.014,  div: 0.00003,  drift: 0.000014 },
-    { code: 'QUTN', name: 'قطن الدلتا',      sector: 'زراعة',  price: 48,  vol: 0.008,  div: 0.00006,  drift: 0.000006 },
-    { code: 'HORS', name: 'حورس للأدوية',    sector: 'أدوية',  price: 176, vol: 0.0105, div: 0.00004,  drift: 0.000012 },
-    { code: 'ZHRT', name: 'زهرة للتجزئة',    sector: 'تجزئة',  price: 92,  vol: 0.0125, div: 0.000034, drift: 0.00001 },
-    { code: 'ASWN', name: 'أسوان للمياه',    sector: 'مرافق',  price: 118, vol: 0.006,  div: 0.000052, drift: 0.000008 },
-    { code: 'RMLS', name: 'رمال للسياحة',    sector: 'سياحة',  price: 73,  vol: 0.016,  div: 0.000022, drift: 0.00001 },
-    { code: 'VNUS', name: 'فينوس للتأمين',   sector: 'تأمين',  price: 158, vol: 0.009,  div: 0.000038, drift: 0.000009 },
-    { code: 'NJOM', name: 'نجوم للإعلام',    sector: 'إعلام',  price: 54,  vol: 0.0185, div: 0.000014, drift: 0.000012 },
-    { code: 'HDDL', name: 'حديد الدلتا',     sector: 'صناعة',  price: 240, vol: 0.011,  div: 0.000042, drift: 0.000011 },
-    { code: 'NHAS', name: 'نحاس سيناء',      sector: 'تعدين',  price: 132, vol: 0.015,  div: 0.000048, drift: 0.00001 },
-    { code: 'LOTS', name: 'لوتس للعقارات',   sector: 'عقارات', price: 275, vol: 0.012,  div: 0.000028, drift: 0.000013 }
+    { code: 'NILC', name: 'النيل للأسمنت',   sector: 'صناعة',  price: 142, vol: 0.0057, div: 0.000004000, drift: 0.000012 },
+    { code: 'SAFA', name: 'صفا للأغذية',     sector: 'تجزئة',  price: 86,  vol: 0.0043, div: 0.000006250,  drift: 0.00001 },
+    { code: 'ORXT', name: 'أوريكس للتقنية',  sector: 'تقنية',  price: 310, vol: 0.0095,  div: 0.000002250, drift: 0.00002 },
+    { code: 'BAHR', name: 'بحر للشحن',       sector: 'نقل',    price: 64,  vol: 0.0055,  div: 0.000005250, drift: 0.000008 },
+    { code: 'SHMS', name: 'شمس للطاقة',      sector: 'طاقة',   price: 205, vol: 0.0070,  div: 0.000003750,  drift: 0.000014 },
+    { code: 'QUTN', name: 'قطن الدلتا',      sector: 'زراعة',  price: 48,  vol: 0.0040,  div: 0.000007500,  drift: 0.000006 },
+    { code: 'HORS', name: 'حورس للأدوية',    sector: 'أدوية',  price: 176, vol: 0.0053, div: 0.000005000,  drift: 0.000012 },
+    { code: 'ZHRT', name: 'زهرة للتجزئة',    sector: 'تجزئة',  price: 92,  vol: 0.0063, div: 0.000004250, drift: 0.00001 },
+    { code: 'ASWN', name: 'أسوان للمياه',    sector: 'مرافق',  price: 118, vol: 0.0030,  div: 0.000006500, drift: 0.000008 },
+    { code: 'RMLS', name: 'رمال للسياحة',    sector: 'سياحة',  price: 73,  vol: 0.0080,  div: 0.000002750, drift: 0.00001 },
+    { code: 'VNUS', name: 'فينوس للتأمين',   sector: 'تأمين',  price: 158, vol: 0.0045,  div: 0.000004750, drift: 0.000009 },
+    { code: 'NJOM', name: 'نجوم للإعلام',    sector: 'إعلام',  price: 54,  vol: 0.0092, div: 0.000001750, drift: 0.000012 },
+    { code: 'HDDL', name: 'حديد الدلتا',     sector: 'صناعة',  price: 240, vol: 0.0055,  div: 0.000005250, drift: 0.000011 },
+    { code: 'NHAS', name: 'نحاس سيناء',      sector: 'تعدين',  price: 132, vol: 0.0075,  div: 0.000006000, drift: 0.00001 },
+    { code: 'LOTS', name: 'لوتس للعقارات',   sector: 'عقارات', price: 275, vol: 0.0060,  div: 0.000003500, drift: 0.000013 }
   ],
 
   /* ===== أخبار السوق ===== */
