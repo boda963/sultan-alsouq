@@ -653,7 +653,16 @@
     });
 
     const med = $('#medallion');
-    med.addEventListener('pointerdown', e => { e.preventDefault(); doTap(e); });
+    let lastTapAt = 0;
+    const onTapStart = e => {
+      const now = Date.now();
+      if (now - lastTapAt < 70) return;
+      lastTapAt = now;
+      if (e && e.cancelable) e.preventDefault();
+      doTap(e);
+    };
+    med.addEventListener('pointerdown', onTapStart);
+    med.addEventListener('click', onTapStart);
 
     document.addEventListener('keydown', e => {
       if (e.code === 'Space' && UI.view === 'market') { e.preventDefault(); doTap(null); }

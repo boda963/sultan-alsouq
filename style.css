@@ -194,8 +194,9 @@ body.sound-off .icon-btn .ic-on{display:none}
 }
 .med-star{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);opacity:.85}
 .med-word{
-  position:relative;font-size:15px;font-weight:900;letter-spacing:2px;
-  color:#4a2f07;opacity:.85;margin-top:-6px;
+  position:relative;font-size:19px;font-weight:900;letter-spacing:3px;
+  color:#3f2705;opacity:.9;margin-top:0;
+  text-shadow:0 1px 0 rgba(255,255,255,.35);
 }
 .med-sub{
   position:relative;font-size:13px;font-weight:800;color:#5a3a08;
