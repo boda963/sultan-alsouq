@@ -389,7 +389,7 @@
       if (hist.length < 2) { el.textContent = '—'; return; }
       const first = hist[0], last = hist[hist.length - 1];
       const pct = ((last - first) / first) * 100;
-      el.textContent = (pct >= 0 ? '+' : '') + pct.toFixed(1) + '%';
+      el.textContent = (pct >= 0 ? '▲ ' : '▼ ') + Math.abs(pct).toFixed(1) + '%';
       el.className = 'chg ' + (pct >= 0 ? 'up' : 'down');
     });
   }

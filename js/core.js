@@ -419,7 +419,7 @@
         amount: offer.amount, rate: offer.rate, term: offer.term,
         dueAt: Date.now() + offer.term * 1000, name: offer.name
       });
-      this.emit('toast', { type: 'good', text: 'استلمت ' + Fmt.num(offer.amount) + ' دينار — سددها في ' + Fmt.clock(offer.term) });
+      this.emit('toast', { type: 'good', text: 'استلمت ' + Fmt.num(offer.amount) + ' دينار — سددها في ' + Fmt.mins(offer.term) });
       this.emit('sound', 'buy');
       return true;
     },
