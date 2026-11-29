@@ -1,0 +1,19 @@
+{
+  "name": "سلطان السوق",
+  "short_name": "سلطان السوق",
+  "description": "لعبة عربية لبناء إمبراطورية تجارية من بسطة صغيرة. فلوس افتراضية بالكامل للترفيه فقط.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071016",
+  "theme_color": "#071016",
+  "categories": ["games", "simulation"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
